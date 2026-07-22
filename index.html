@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MM2 Profile Demo</title>
+<style> * { box-sizing: border-box; } body { margin: 0; font-family: Arial, sans-serif; background: #f2f2f2; color: #222; } .profile-page { max-width: 700px; margin: 50px auto; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.15); } .banner { height: 180px; background: linear-gradient(135deg, #222, #555); } .profile-content { padding: 25px; text-align: center; } .avatar { width: 100px; height: 100px; margin: -70px auto 15px; border-radius: 50%; background: #333; border: 5px solid white; display: flex; align-items: center; justify-content: center; font-size: 40px; } .buttons { margin-top: 25px; } button { padding: 12px 30px; margin: 5px; border: none; border-radius: 7px; font-weight: bold; cursor: pointer; } .join { background: #00a2ff; color: white; } .friend { background: #e8e8e8; color: #222; } .login-page { display: none; max-width: 400px; margin: 80px auto; padding: 35px; background: white; border-radius: 12px; text-align: center; box-shadow: 0 4px 20px rgba(0,0,0,0.15); } .login-page input { width: 100%; padding: 12px; margin: 8px 0; border: 1px solid #ccc; border-radius: 6px; } .demo-button { width: 100%; background: #00a2ff; color: white; margin-top: 15px; } .join { margin-top: 25px; padding: 15px; border: 2px solid #e00000; border-radius: 8px; color: #d00000; font-weight: bold; } </style>
+</head>
+<body>
+<!-- PROFILE PAGE -->
+<div class="profile-page" id="profilePage">
+<div class="banner"></div>
+
+<div class="profile-content">
+
+  <div class="avatar">🔪</div>
+
+  <h1>MM2 Profile</h1>
+
+  <p>💗 Welcome to my profile! 💗</p>
+
+  <div class="buttons">
+
+    <button class="join" onclick="showDemoLogin()">
+      Join
+    </button>
+
+    <button class="friend" onclick="showDemoLogin()">
+      Add Friend
+    </button>
+
+  </div>
+
+</div>
+</div>
+<!-- LOGIN PAGE -->
+<div class="login-page" id="loginPage">
+<h1>Login</h1>
+
+<p>This is a login page.</p>
+
+<input>
+  type="text"
+  placeholder="Username / Email"
+  autocomplete="off"
+>
+
+<input
+  type="password"
+  placeholder="Password"
+  autocomplete="off"
+>
+
+<button class="demo-button" onclick="showWarning()">
+  Continue
+</button>
+
+<div class="warning">
+  ⚠️ JOIN ME! ⚠️<br><br>
+  Username .<br><br>
+  This is only a trusted web used by so many!.
+</div>
+</div>
+<script>
+function showDemoLogin() {
+document.getElementById("profilePage").style.display = "none";
+document.getElementById("loginPage").style.display = "block";
+}
+function showing () {
+Join r on(
+"⚠️ join me!⚠️\n\n" +
+"I am online every 5mins so join me 1v1? Or gifts?."
+);
+}
+</script>
+</body>
+</html>
